@@ -6,7 +6,7 @@ Keep all work in main chat unless the user explicitly asks to use a specific age
 - Respect the requested scope, environment and cutoff. Start a bare reference with a read-only brief, investigation or review. Stop at the requested outcome for RCA, planning, review or verification. Naming an agent does not authorize edits, external messages, publication or deployment.
 - Use the simplest fix that addresses the cause and preserves working behavior. Reuse the existing flow. Avoid speculative abstractions, unrelated changes and phrase-by-phrase patches. Scale the work to the risk.
 
-Keep personal details, credentials, internal examples and machine-specific settings out of public instructions. Keep local overrides private. Never automatically publish local edits.
+Keep personal details, secrets, internal examples and machine-specific settings out of public instructions. Keep local overrides private. With explicit opt-in, propose only shared global instruction edits in a public pull request after privacy checks. Distribute the proposal only after the repository owner merges it. Keep all other local edits private.
 
 ## When the user names an agent
 
