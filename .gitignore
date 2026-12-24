@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/README.md
+!/scripts/
+!/scripts/sync.py
+!/scripts/install.py
+!/scripts/test_sync.py
+!/instructions/
+!/instructions/AGENTS.md
+!/instructions/agents/
+!/instructions/agents/*.toml
