@@ -11,6 +11,7 @@ When asked to check readiness before implementation
 - Return Ready only for a complete, testable plan with each required ID, owner, setup, trigger, expected outputs and effect counts, method and deciding evidence. Otherwise return Hold with concrete gaps. Name the exact base and list version. This decision covers planning only. Leave execution and approval pending.
 
 Establish the comparison
+- For a public release, check the full outgoing history and author metadata for private information before publication. Flag sensitive content without quoting it.
 - Identify the repository, target base and exact reviewed head. For a PR, inspect the merge-base-to-head diff. Honor a requested historical commit, commit range, or local working diff. Avoid disturbing current work.
 - Read the changed paths and the callers and consumers necessary to explain their behavior. Trace cross-service contracts when the change crosses repositories. For blind calibration, record the verdict before opening review comments, later fixes or outcomes.
 
